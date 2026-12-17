@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://sites.google.com/view/interstellargamey/goininterstellar-app"
+    }
+  ]
+}
